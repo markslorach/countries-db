@@ -4,6 +4,8 @@
 
 A searchable and filterable database of countries around the world.
 
+**Live site:** [https://countriesdb.markslorach.com/](https://countriesdb.markslorach.com/)
+
 ## Features
 
 - Browse all countries
@@ -43,22 +45,12 @@ TEST_USER_EMAIL=your_test_user_email # for test/demo accounts
 - `NEXT_PUBLIC_BETTER_AUTH_URL`: Better Auth service URL
 - `TEST_USER_EMAIL`: for test/demo user logic
 
-### Development
+### Development, Build and Preview
 
 ```bash
-pnpm dev
-```
-
-### Build
-
-```bash
-pnpm build
-```
-
-### Preview
-
-```bash
-pnpm start
+pnpm dev    # start the development server
+pnpm build  # create a production build
+pnpm start  # preview the production build locally
 ```
 
 ## Tech Stack
