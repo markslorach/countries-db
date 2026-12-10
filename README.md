@@ -2,7 +2,7 @@
 
 # CountriesDB
 
-A modern, searchable and filterable database of countries around the world.
+A searchable and filterable database of countries around the world.
 
 ## Features
 
